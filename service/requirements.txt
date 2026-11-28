@@ -1,0 +1,12 @@
+# --- Noyau (obligatoire) ---
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pymysql>=1.1            # accès MariaDB (en dev : SQLite via la bibliothèque standard)
+rdflib>=7.0             # graphe OWL/RDF + SPARQL 1.1 – licence BSD
+owlrl>=1.0.3            # raisonneur OWL 2 RL – licence W3C
+python-multipart>=0.0.9 # upload audio
+# --- Optionnel ---
+pypdf>=4.0              # lecture des PDF (BF15)
+faster-whisper>=1.0     # reconnaissance vocale locale (modèle whisper-tn-ct2)
+sentence-transformers>=3.0  # embeddings multilingues (EMBEDDING_BACKEND=st)
+pytest>=8.0

@@ -1,0 +1,25 @@
+{"q": "Je cherche un terrain de 3000 m² près du port", "lang": "fr", "concepts": ["lot", "port"]}
+{"q": "I need a plot near the airport", "lang": "en", "concepts": ["lot", "aeroport"]}
+{"q": "n7eb 9at3a ard 3000 m2 f Sfax", "lang": "tn", "concepts": ["lot", "gov_20"]}
+{"q": "3andi projet sardine", "lang": "tn", "concepts": ["projet", "peche"]}
+{"q": "عندي مشروع سردين", "lang": "tn", "concepts": ["projet", "peche"]}
+{"q": "نحب أرض قريبة من الميناء", "lang": "tn", "concepts": ["lot", "port"]}
+{"q": "أريد قطعة أرض في صفاقس", "lang": "ar", "concepts": ["lot", "gov_20"]}
+{"q": "Ich möchte ein Grundstück in Sousse", "lang": "de", "concepts": ["lot", "gov_21"]}
+{"q": "Sanayi bölgesinde arsa istiyorum", "lang": "tr", "concepts": ["lot", "zone_industrielle"]}
+{"q": "Quels documents pour participer à une vente aux enchères ?", "lang": "fr", "concepts": ["documents", "enchere"]}
+{"q": "wra9et el mazad", "lang": "tn", "concepts": ["documents", "enchere"]}
+{"q": "La banque me demande un papier pour mon prêt", "lang": "fr", "concepts": ["banque_pret", "documents"]}
+{"q": "attestation de mainlevée", "lang": "fr", "concepts": ["srv_mainlevee"]}
+{"q": "شهادة رفع اليد", "lang": "ar", "concepts": ["srv_mainlevee"]}
+{"q": "Which agency handles fishing projects?", "lang": "en", "concepts": ["peche", "projet"]}
+{"q": "terrain avec gaz naturel et électricité", "lang": "fr", "concepts": ["lot", "gaz", "electricite"]}
+{"q": "billigstes Grundstück nahe Hafen", "lang": "de", "concepts": ["lot", "port", "i_moins_cher"]}
+{"q": "en ucuz arsa limana yakın", "lang": "tr", "concepts": ["lot", "i_moins_cher"]}
+{"q": "comment contacter l'AFI", "lang": "fr", "concepts": ["contact", "afi"]}
+{"q": "كيفاش نتصل بالوكالة", "lang": "tn", "concepts": ["contact"]}
+{"q": "zone de développement régional subvention", "lang": "fr", "concepts": ["dev_regional", "subvention"]}
+{"q": "projet textile à Bizerte", "lang": "fr", "concepts": ["projet", "textile", "gov_6"]}
+{"q": "usine d'huile d'olive à Kairouen", "lang": "fr", "concepts": ["agroalimentaire", "gov_10"]}
+{"q": "fraix pour copie conforme", "lang": "fr", "concepts": ["srv_copie_conforme"]}
+{"q": "étude de projet industriel", "lang": "fr", "concepts": ["etude_projet"]}

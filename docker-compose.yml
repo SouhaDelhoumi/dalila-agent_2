@@ -1,0 +1,9 @@
+# Service Python seul (Laravel et MariaDB existent déjà chez l'AFI).
+services:
+  dalila-agent:
+    build: ./service
+    env_file: ./service/.env
+    ports: ["127.0.0.1:8010:8010"]      # écoute en local uniquement : seul Laravel l'appelle
+    restart: unless-stopped
+    volumes:
+      - ./models:/data/models:ro        # optionnel : modèle Whisper local
